@@ -1,0 +1,16 @@
+{
+  "name": "practica8-api-mvc-jwt",
+  "version": "1.0.0",
+  "description": "API de productos con arquitectura MVC y autenticacion JWT (Express + Mongoose)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.0"
+  }
+}
